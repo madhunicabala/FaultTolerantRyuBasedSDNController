@@ -84,15 +84,14 @@ cd sdn-fault-tolerant
 ```
 sdn-fault-tolerant/
 ├── controllers/
-│   ├── master_controller.py      # Master controller implementation
-│   └── slave_controller.py       # Slave controller implementation
+│   ├── ft_distributed_controller.py      # Master and passive Slave controller implementation
+│          
 ├── topologies/
-│   ├── simple_topo.py            # Basic 2-switch topology
-│   ├── linear_topo.py            # Linear multi-switch topology
-│   └── mesh_topo.py              # Complex mesh topology
+│   ├── topology.py            # Cotains Basic 2-switch, linear , mesh , triangaular  (needs STP) topology
+│   
 ├── utils/
 │   ├── redis_monitor.py          # Real-time Redis state monitoring
-│   └── demo_script.sh            # Automated demonstration script
+│   └── demo.sh            # Automated demonstration script
 ├── tests/
 │   └── test_failover.py          # Failover test scenarios
 ├── README.md
