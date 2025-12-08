@@ -182,9 +182,7 @@ HANDOVER_DELAY = 2          # Seconds to wait during graceful handover
 - Brief packet loss (~1-2 seconds) may occur during role transition
 - Tested primarily on linear topologies; triangle topologies may cause MAC flapping
 
-## Team
-
-- **Made** 
+## Team 
 - **Madhunica Balasubramanian**
 - **Harshwardhan Ashish Bhangale**
 - **Minny Chau Ho**
